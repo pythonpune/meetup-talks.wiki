@@ -27,6 +27,11 @@ Thanks and Regards,
 PythonPune Team
 ```
 
+### Examples
+1. https://www.meetup.com/PythonPune/messages/83601412/
+2. https://www.meetup.com/PythonPune/messages/83483757/
+3. https://www.meetup.com/PythonPune/messages/83416285/
+
 ## Online event notification - II
 Email to the meetup.com mailing list on the day of the event (preferably in the morning around 09:00 AM).
 
@@ -47,6 +52,12 @@ Thanks,
 PythonPune Team
 ```
 
+### Examples
+1. https://www.meetup.com/PythonPune/messages/83421522/
+2. https://www.meetup.com/PythonPune/messages/83369863/
+3. https://www.meetup.com/PythonPune/messages/83314629/
+
+## How to
 ### How to send an email to meetup.com mailing list
 It's recommended to send the emails to meetup.com mailing list via
 meetup.com user interface. Sending from a mail client / web mail
