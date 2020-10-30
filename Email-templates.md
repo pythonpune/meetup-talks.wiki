@@ -75,3 +75,5 @@ causes the links to appear in a bad format to the group members.
 - Fill in the message from the template. (*Do NOT use ‘Edit HTML Source’*).
 - Select any links and click on ‘Insert/edit link’.
 - ‘Preview’ the message and then ‘Submit’ it.
+
+You can find all the old emails here, https://www.meetup.com/PythonPune/messages/archive/
