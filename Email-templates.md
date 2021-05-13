@@ -1,3 +1,41 @@
+## Online event notification - 0
+Email to the different Python communities mailing list and meetup.com mailing list when event is announced (First week of the month).
+
+```eml
+Subject: CFP for <Month> PythonPune meetup is now open
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+Hello everyone,
+
+We are excited to announce Call For Proposals (CFP) for <Month>
+PythonPune meetup[1] is open now. This would be an online meetup on
+<DD> <MONTH>, <YEAR>.
+
+Everyone is encouraged to submit a talk.
+
+You can submit a talk which is not just related to Python Programming
+language but also any programming language, new libraries learned,
+some awesome projects you worked on, something new in Data Science,
+Machine Learning, Automation, Cloud, Containers, Hardware, but not
+limited to these.
+
+It can be 25-30 minutes talk or 10-15 minutes lightning talk.
+
+How do I submit a talk?
+  Fill out the form[2] with details of your talk on GitHub repository
+  pythonpune/meetup-talks.
+
+If you need any help regarding submission, reach out to us[3].
+
+Looking forward to your proposals.
+
+[1] https://www.meetup.com/PythonPune/events/<event-id>
+[2] http://cfp.pythonpune.in/
+[3] https://pythonpune.in/#join
+
+Thanks,
+PythonPune Team
+```
+
 ## Online event notification - I
 Email to the meetup.com mailing list few days before the event (preferably 3 to 4 days).
 
